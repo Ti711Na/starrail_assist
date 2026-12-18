@@ -1,0 +1,4603 @@
+{
+ "1001": {
+  "key": "March7th",
+  "mains": {
+   "3": [
+    "DefenceAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "DefenceAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "DefenceAddedRatio"
+   ],
+   "6": [
+    "DefenceAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 1.0,
+   "DefenceDelta": 1.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "1002": {
+  "key": "DanHeng",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "WindAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "309"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ],
+   [
+    "117",
+    "117"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1003": {
+  "key": "Himeko",
+  "mains": {
+   "3": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "FireAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "315"
+  ],
+  "relic_sets": [
+   [
+    "115",
+    "115"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1004": {
+  "key": "Welt",
+  "mains": {
+   "3": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ImaginaryAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1004b1": {
+  "key": "WeltB1",
+  "mains": {
+   "3": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ImaginaryAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "309",
+   "311",
+   "314"
+  ],
+  "relic_sets": [
+   [
+    "117",
+    "117"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1005": {
+  "key": "Kafka",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ThunderAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.5,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1005b1": {
+  "key": "KafkaB1",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ThunderAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "322",
+   "311"
+  ],
+  "relic_sets": [
+   [
+    "116",
+    "116"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1006": {
+  "key": "SilverWolf",
+  "mains": {
+   "3": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "QuantumAddedRatio",
+    "AttackAddedRatio",
+    "HPAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "6": [
+    "SPRatioBase",
+    "AttackAddedRatio",
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1006b1": {
+  "key": "SilverWolfB1",
+  "mains": {
+   "3": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "QuantumAddedRatio",
+    "AttackAddedRatio",
+    "HPAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "6": [
+    "SPRatioBase",
+    "AttackAddedRatio",
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1008": {
+  "key": "Arlan",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ThunderAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "309"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1009": {
+  "key": "Asta",
+  "mains": {
+   "3": [],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.25,
+   "DefenceDelta": 0.25,
+   "HPAddedRatio": 0.25,
+   "HPDelta": 0.25,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1013": {
+  "key": "Herta",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "IceAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "315"
+  ],
+  "relic_sets": [
+   [
+    "115",
+    "115"
+   ],
+   [
+    "122",
+    "122"
+   ],
+   [
+    "104",
+    "104"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1014": {
+  "key": "Saber",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "WindAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "306",
+   "311"
+  ],
+  "relic_sets": [
+   [
+    "126",
+    "126"
+   ],
+   [
+    "122",
+    "122"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1015": {
+  "key": "Archer",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "QuantumAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "309",
+   "324"
+  ],
+  "relic_sets": [
+   [
+    "126",
+    "126"
+   ],
+   [
+    "108",
+    "108"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1101": {
+  "key": "Bronya",
+  "mains": {
+   "3": [
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [],
+   "6": [
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1102": {
+  "key": "Seele",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "QuantumAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1102b1": {
+  "key": "SeeleB1",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "QuantumAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "309",
+   "324",
+   "311"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ],
+   [
+    "108",
+    "108"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1103": {
+  "key": "Serval",
+  "mains": {
+   "3": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ThunderAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "311",
+   "309",
+   "308"
+  ],
+  "relic_sets": [
+   [
+    "117",
+    "117"
+   ],
+   [
+    "122",
+    "122"
+   ],
+   [
+    "109",
+    "109"
+   ],
+   [
+    "110",
+    "110"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1104": {
+  "key": "Gepard",
+  "mains": {
+   "3": [
+    "DefenceAddedRatio"
+   ],
+   "4": [
+    "DefenceAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "DefenceAddedRatio"
+   ],
+   "6": [
+    "DefenceAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 1.0,
+   "DefenceDelta": 1.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.75,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "1105": {
+  "key": "Natasha",
+  "mains": {
+   "3": [
+    "HPAddedRatio",
+    "HealRatioBase"
+   ],
+   "4": [
+    "HPAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "HPAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "1106": {
+  "key": "Pela",
+  "mains": {
+   "3": [
+    "StatusProbabilityBase",
+    "HPAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "HPAddedRatio",
+    "DefenceAddedRatio",
+    "IceAddedRatio"
+   ],
+   "6": [
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.25,
+   "DefenceDelta": 0.25,
+   "HPAddedRatio": 0.25,
+   "HPDelta": 0.25,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1107": {
+  "key": "Clara",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "PhysicalAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "315"
+  ],
+  "relic_sets": [
+   [
+    "105",
+    "105"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1108": {
+  "key": "Sampo",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "WindAddedRatio"
+   ],
+   "6": [
+    "SPRatioBase",
+    "AttackAddedRatio",
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "322",
+   "311"
+  ],
+  "relic_sets": [
+   [
+    "116",
+    "116"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1109": {
+  "key": "Hook",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "FireAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "309",
+   "311"
+  ],
+  "relic_sets": [
+   [
+    "117",
+    "117"
+   ],
+   [
+    "122",
+    "122"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1110": {
+  "key": "Lynx",
+  "mains": {
+   "3": [
+    "HPAddedRatio",
+    "HealRatioBase"
+   ],
+   "4": [
+    "HPAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "HPAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "1111": {
+  "key": "Luka",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "PhysicalAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "307",
+   "311",
+   "322"
+  ],
+  "relic_sets": [
+   [
+    "116",
+    "116"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 1.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1112": {
+  "key": "Topaz",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "FireAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "315",
+   "318"
+  ],
+  "relic_sets": [
+   [
+    "115",
+    "115"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1201": {
+  "key": "Qingque",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "QuantumAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "309",
+   "324"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ],
+   [
+    "108",
+    "108"
+   ],
+   [
+    "124",
+    "124"
+   ],
+   [
+    "121",
+    "121"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1202": {
+  "key": "Tingyun",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "HPAddedRatio",
+    "DefenceAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "HPAddedRatio",
+    "DefenceAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.25,
+   "DefenceDelta": 0.25,
+   "HPAddedRatio": 0.25,
+   "HPDelta": 0.25,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1203": {
+  "key": "Luocha",
+  "mains": {
+   "3": [
+    "HealRatioBase",
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "HPAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "6": [
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "1204": {
+  "key": "JingYuan",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ThunderAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "318",
+   "306"
+  ],
+  "relic_sets": [
+   [
+    "115",
+    "115"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1205": {
+  "key": "Blade",
+  "mains": {
+   "3": [
+    "CriticalDamageBase",
+    "CriticalChanceBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "HPAddedRatio"
+   ],
+   "5": [
+    "WindAddedRatio",
+    "HPAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.25,
+   "AttackDelta": 0.25,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1205b1": {
+  "key": "BladeB1",
+  "mains": {
+   "3": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio"
+   ],
+   "4": [
+    "SpeedDelta",
+    "HPAddedRatio"
+   ],
+   "5": [
+    "WindAddedRatio",
+    "HPAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "319",
+   "306"
+  ],
+  "relic_sets": [
+   [
+    "113",
+    "113"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1206": {
+  "key": "Sushang",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "PhysicalAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "311",
+   "307",
+   "309"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ],
+   [
+    "105",
+    "105"
+   ],
+   [
+    "119",
+    "119"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1207": {
+  "key": "Yukong",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ImaginaryAddedRatio"
+   ],
+   "6": [
+    "SPRatioBase",
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1208": {
+  "key": "FuXuan",
+  "mains": {
+   "3": [
+    "HPAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "4": [
+    "HPAddedRatio",
+    "DefenceAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "HPAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio",
+    "DefenceAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.75,
+   "DefenceDelta": 0.75,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "1209": {
+  "key": "Yanqing",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "IceAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "309",
+   "311"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ],
+   [
+    "104",
+    "104"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1210": {
+  "key": "Guinaifen",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "FireAddedRatio"
+   ],
+   "6": [
+    "SPRatioBase",
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.5,
+   "AttackDelta": 0.5,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.25,
+   "DefenceDelta": 0.25,
+   "HPAddedRatio": 0.25,
+   "HPDelta": 0.25,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1211": {
+  "key": "Bailu",
+  "mains": {
+   "3": [
+    "HealRatioBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "HPAddedRatio"
+   ],
+   "5": [
+    "HPAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "1212": {
+  "key": "Jingliu",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "IceAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1212b1": {
+  "key": "JingliuB1",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "HPAddedRatio"
+   ],
+   "4": [
+    "HPAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "HPAddedRatio",
+    "IceAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "319",
+   "309"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ],
+   [
+    "108",
+    "108"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1213": {
+  "key": "ImbibitorLunae",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ImaginaryAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "309",
+   "324"
+  ],
+  "relic_sets": [
+   [
+    "102",
+    "102"
+   ],
+   [
+    "108",
+    "108"
+   ],
+   [
+    "112",
+    "112"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1214": {
+  "key": "Xueyi",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "QuantumAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "307",
+   "306",
+   "301",
+   "311"
+  ],
+  "relic_sets": [
+   [
+    "108",
+    "108"
+   ],
+   [
+    "124",
+    "124"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 1.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1215": {
+  "key": "Hanya",
+  "mains": {
+   "3": [],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [],
+   "6": [
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.25,
+   "DefenceDelta": 0.25,
+   "HPAddedRatio": 0.25,
+   "HPDelta": 0.25,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1217": {
+  "key": "Huohuo",
+  "mains": {
+   "3": [
+    "HPAddedRatio",
+    "HealRatioBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "HPAddedRatio"
+   ],
+   "5": [
+    "HPAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "1217b1": {
+  "key": "HuohuoB1",
+  "mains": {
+   "3": [
+    "HPAddedRatio",
+    "HealRatioBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "HPAddedRatio"
+   ],
+   "5": [
+    "HPAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "1218": {
+  "key": "Jiaoqiu",
+  "mains": {
+   "3": [
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.5,
+   "AttackDelta": 0.5,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1220": {
+  "key": "Feixiao",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "WindAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "315"
+  ],
+  "relic_sets": [
+   [
+    "120",
+    "120"
+   ],
+   [
+    "115",
+    "115"
+   ],
+   [
+    "110",
+    "110"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1221": {
+  "key": "Yunli",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "PhysicalAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "315"
+  ],
+  "relic_sets": [
+   [
+    "120",
+    "120"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1222": {
+  "key": "Lingsha",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "HealRatioBase",
+    "DefenceAddedRatio",
+    "HPAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "DefenceAddedRatio",
+    "HPAddedRatio",
+    "FireAddedRatio"
+   ],
+   "6": [
+    "BreakDamageAddedRatioBase",
+    "SPRatioBase",
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 1.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "1223": {
+  "key": "Moze",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ThunderAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "315",
+   "314"
+  ],
+  "relic_sets": [
+   [
+    "117",
+    "117"
+   ],
+   [
+    "115",
+    "115"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1224": {
+  "key": "March7thImaginary",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ImaginaryAddedRatio"
+   ],
+   "6": [
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "307",
+   "316",
+   "309",
+   "314"
+  ],
+  "relic_sets": [
+   [
+    "119",
+    "119"
+   ],
+   [
+    "102",
+    "102"
+   ],
+   [
+    "112",
+    "112"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 1.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1225": {
+  "key": "Fugue",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "FireAddedRatio"
+   ],
+   "6": [
+    "SPRatioBase",
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "316",
+   "307"
+  ],
+  "relic_sets": [
+   [
+    "111",
+    "111"
+   ],
+   [
+    "110",
+    "110"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 1.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1301": {
+  "key": "Gallagher",
+  "mains": {
+   "3": [
+    "HealRatioBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [],
+   "6": [
+    "SPRatioBase",
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 1.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "1302": {
+  "key": "Argenti",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "PhysicalAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "306",
+   "311"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ],
+   [
+    "105",
+    "105"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1303": {
+  "key": "RuanMei",
+  "mains": {
+   "3": [],
+   "4": [],
+   "5": [],
+   "6": [
+    "SPRatioBase",
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 1.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1304": {
+  "key": "Aventurine",
+  "mains": {
+   "3": [
+    "DefenceAddedRatio",
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "DefenceAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "ImaginaryAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "6": [
+    "DefenceAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.25,
+   "CriticalDamageBase": 0.25,
+   "DefenceAddedRatio": 1.0,
+   "DefenceDelta": 1.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1305": {
+  "key": "DrRatio",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ImaginaryAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "315",
+   "314"
+  ],
+  "relic_sets": [
+   [
+    "117",
+    "117"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1306": {
+  "key": "Sparkle",
+  "mains": {
+   "3": [
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [],
+   "6": [
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1306b1": {
+  "key": "SparkleB1",
+  "mains": {
+   "3": [
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [],
+   "6": [
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1307": {
+  "key": "BlackSwan",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "WindAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1307b1": {
+  "key": "BlackSwanB1",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "WindAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "322",
+   "311",
+   "303"
+  ],
+  "relic_sets": [
+   [
+    "116",
+    "116"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1308": {
+  "key": "Acheron",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "ThunderAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "314"
+  ],
+  "relic_sets": [
+   [
+    "117",
+    "117"
+   ],
+   [
+    "115",
+    "115"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1309": {
+  "key": "Robin",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "PhysicalAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1310": {
+  "key": "Firefly",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.5,
+   "AttackDelta": 0.5,
+   "BreakDamageAddedRatioBase": 1.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1310b1": {
+  "key": "FireflyB1",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "316"
+  ],
+  "relic_sets": [
+   [
+    "119",
+    "119"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.5,
+   "AttackDelta": 0.5,
+   "BreakDamageAddedRatioBase": 1.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1312": {
+  "key": "Misha",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "IceAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "309",
+   "311",
+   "306"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ],
+   [
+    "117",
+    "117"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1313": {
+  "key": "Sunday",
+  "mains": {
+   "3": [
+    "CriticalDamageBase"
+   ],
+   "4": [],
+   "5": [],
+   "6": [
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1314": {
+  "key": "Jade",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "QuantumAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "315",
+   "314"
+  ],
+  "relic_sets": [
+   [
+    "115",
+    "115"
+   ],
+   [
+    "108",
+    "108"
+   ],
+   [
+    "124",
+    "124"
+   ],
+   [
+    "121",
+    "121"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1315": {
+  "key": "Boothill",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "PhysicalAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "307"
+  ],
+  "relic_sets": [
+   [
+    "111",
+    "118"
+   ],
+   [
+    "119",
+    "119"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.25,
+   "AttackDelta": 0.25,
+   "BreakDamageAddedRatioBase": 1.0,
+   "CriticalChanceBase": 0.25,
+   "CriticalDamageBase": 0.25,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1317": {
+  "key": "Rappa",
+  "mains": {
+   "3": [
+    "AttackAddedRatio"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "ImaginaryAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "307"
+  ],
+  "relic_sets": [
+   [
+    "119",
+    "119"
+   ],
+   [
+    "110",
+    "110"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.5,
+   "AttackDelta": 0.5,
+   "BreakDamageAddedRatioBase": 1.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1321": {
+  "key": "TheDahlia",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "FireAddedRatio"
+   ],
+   "6": [
+    "SPRatioBase",
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "316"
+  ],
+  "relic_sets": [
+   [
+    "119",
+    "119"
+   ],
+   [
+    "111",
+    "111"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 1.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1401": {
+  "key": "TheHerta",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "IceAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "314",
+   "309"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1402": {
+  "key": "Aglaea",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ThunderAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "318",
+   "309"
+  ],
+  "relic_sets": [
+   [
+    "123",
+    "123"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.5,
+   "AttackDelta": 0.5,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1403": {
+  "key": "Tribbie",
+  "mains": {
+   "3": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio"
+   ],
+   "4": [
+    "SpeedDelta",
+    "HPAddedRatio"
+   ],
+   "5": [
+    "QuantumAddedRatio",
+    "HPAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "319"
+  ],
+  "relic_sets": [
+   [
+    "108",
+    "108"
+   ],
+   [
+    "113",
+    "113"
+   ],
+   [
+    "124",
+    "124"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1404": {
+  "key": "Mydei",
+  "mains": {
+   "3": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio"
+   ],
+   "4": [
+    "SpeedDelta",
+    "HPAddedRatio"
+   ],
+   "5": [
+    "ImaginaryAddedRatio",
+    "HPAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "319",
+   "309"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1405": {
+  "key": "Anaxa",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "WindAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "309",
+   "311",
+   "314",
+   "301",
+   "311"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ],
+   [
+    "108",
+    "108"
+   ],
+   [
+    "117",
+    "117"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1406": {
+  "key": "Cipher",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "QuantumAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "306",
+   "315",
+   "311"
+  ],
+  "relic_sets": [
+   [
+    "117",
+    "117"
+   ],
+   [
+    "108",
+    "108"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.5,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1407": {
+  "key": "Castorice",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "HPAddedRatio"
+   ],
+   "4": [
+    "HPAddedRatio"
+   ],
+   "5": [
+    "HPAddedRatio",
+    "QuantumAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "319"
+  ],
+  "relic_sets": [
+   [
+    "124",
+    "124"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1408": {
+  "key": "Phainon",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "PhysicalAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "309"
+  ],
+  "relic_sets": [
+   [
+    "126",
+    "126"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1409": {
+  "key": "Hyacine",
+  "mains": {
+   "3": [
+    "CriticalDamageBase",
+    "HPAddedRatio",
+    "HealRatioBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "HPAddedRatio"
+   ],
+   "5": [
+    "HPAddedRatio",
+    "WindAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "320",
+   "319",
+   "321"
+  ],
+  "relic_sets": [
+   [
+    "125",
+    "125"
+   ],
+   [
+    "127",
+    "127"
+   ],
+   [
+    "123",
+    "123"
+   ],
+   [
+    "110",
+    "110"
+   ],
+   [
+    "114",
+    "114"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "1410": {
+  "key": "Hysilens",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "PhysicalAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "322",
+   "303"
+  ],
+  "relic_sets": [
+   [
+    "116",
+    "116"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 1.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1412": {
+  "key": "Cerydra",
+  "mains": {
+   "3": [
+    "AttackAddedRatio"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "WindAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.75,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1413": {
+  "key": "Evernight",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "HPAddedRatio"
+   ],
+   "4": [
+    "HPAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "HPAddedRatio",
+    "IceAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "319",
+   "321"
+  ],
+  "relic_sets": [
+   [
+    "127",
+    "127"
+   ],
+   [
+    "124",
+    "124"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1414": {
+  "key": "PermansorTerrae",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "SPRatioBase",
+    "AttackAddedRatio"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "1415": {
+  "key": "Cyrene",
+  "mains": {
+   "3": [
+    "HPAddedRatio",
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "HPAddedRatio"
+   ],
+   "5": [
+    "HPAddedRatio",
+    "IceAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "319",
+   "323",
+   "321"
+  ],
+  "relic_sets": [
+   [
+    "127",
+    "127"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1501": {
+  "key": "Sparxie",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "FireAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "324",
+   "325",
+   "309",
+   "314"
+  ],
+  "relic_sets": [
+   [
+    "129",
+    "129"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1502": {
+  "key": "Yaoguang",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "PhysicalAddedRatio"
+   ],
+   "6": [
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "324",
+   "325"
+  ],
+  "relic_sets": [
+   [
+    "129",
+    "129"
+   ],
+   [
+    "130",
+    "130"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1503": {
+  "key": "Pearl",
+  "mains": {
+   "3": [
+    "DefenceAddedRatio",
+    "HealRatioBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "DefenceAddedRatio"
+   ],
+   "5": [
+    "DefenceAddedRatio"
+   ],
+   "6": [
+    "SPRatioBase",
+    "DefenceAddedRatio"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 1.0,
+   "DefenceDelta": 1.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "1504": {
+  "key": "Ashveil",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ThunderAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "326",
+   "315",
+   "314"
+  ],
+  "relic_sets": [
+   [
+    "115",
+    "115"
+   ],
+   [
+    "117",
+    "117"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1505": {
+  "key": "Evanescia",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "PhysicalAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "325",
+   "324"
+  ],
+  "relic_sets": [
+   [
+    "129",
+    "129"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.25,
+   "AttackDelta": 0.25,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1506": {
+  "key": "SilverWolfLv999",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "HPAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "325"
+  ],
+  "relic_sets": [
+   [
+    "129",
+    "129"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1507": {
+  "key": "MortenaxBlade",
+  "mains": {
+   "3": [
+    "CriticalDamageBase",
+    "CriticalChanceBase",
+    "HPAddedRatio"
+   ],
+   "4": [
+    "SpeedDelta",
+    "HPAddedRatio"
+   ],
+   "5": [
+    "FireAddedRatio",
+    "HPAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "319"
+  ],
+  "relic_sets": [
+   [
+    "132",
+    "132"
+   ],
+   [
+    "106",
+    "106"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1508": {
+  "key": "RinTohsaka",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "QuantumAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "324"
+  ],
+  "relic_sets": [
+   [
+    "108",
+    "108"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1509": {
+  "key": "Gilgamesh",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "ThunderAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "328"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1510": {
+  "key": "HimekoNova",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "FireAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "327"
+  ],
+  "relic_sets": [
+   [
+    "131",
+    "131"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 0.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1511": {
+  "key": "AeonAha",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [
+    "HPAddedRatio",
+    "DefenceAddedRatio"
+   ],
+   "6": [
+    "DefenceAddedRatio",
+    "HPAddedRatio"
+   ]
+  },
+  "ornament_sets": [
+   "325",
+   "329"
+  ],
+  "relic_sets": [
+   [
+    "129",
+    "129"
+   ],
+   [
+    "133",
+    "133"
+   ],
+   [
+    "130",
+    "130"
+   ],
+   [
+    "121",
+    "121"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1512": {
+  "key": "RobinSummeretto",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "HPAddedRatio"
+   ],
+   "4": [
+    "SpeedDelta",
+    "HPAddedRatio"
+   ],
+   "5": [
+    "HPAddedRatio",
+    "WindAddedRatio"
+   ],
+   "6": [
+    "HPAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "323"
+  ],
+  "relic_sets": [
+   [
+    "127",
+    "127"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 1.0,
+   "HPDelta": 1.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1513": {
+  "key": "AventurineWaveflair",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "QuantumAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "325"
+  ],
+  "relic_sets": [
+   [
+    "129",
+    "129"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.25,
+   "AttackDelta": 0.25,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1514": {
+  "key": "Ellen",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "AttackAddedRatio"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "IceAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "309"
+  ],
+  "relic_sets": [
+   [
+    "134",
+    "134"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "1515": {
+  "key": "AstraYao",
+  "mains": {
+   "3": [
+    "AttackAddedRatio",
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "QuantumAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "309"
+  ],
+  "relic_sets": [
+   [
+    "134",
+    "134"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 1.0,
+   "AttackDelta": 1.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "8001": {
+  "key": "TrailblazerDestructionCaelus",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase",
+    "StatusProbabilityBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "AttackAddedRatio",
+    "PhysicalAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "BreakDamageAddedRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "309",
+   "311"
+  ],
+  "relic_sets": [
+   [
+    "122",
+    "122"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.75,
+   "AttackDelta": 0.75,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ },
+ "8003": {
+  "key": "TrailblazerPreservationCaelus",
+  "mains": {
+   "3": [
+    "DefenceAddedRatio"
+   ],
+   "4": [
+    "DefenceAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [
+    "DefenceAddedRatio"
+   ],
+   "6": [
+    "DefenceAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 1.0,
+   "DefenceDelta": 1.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.75,
+   "StatusResistanceBase": 0.5
+  }
+ },
+ "8005": {
+  "key": "TrailblazerHarmonyCaelus",
+  "mains": {
+   "3": [],
+   "4": [
+    "SpeedDelta"
+   ],
+   "5": [],
+   "6": [
+    "BreakDamageAddedRatioBase",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 1.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 0.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "8007": {
+  "key": "TrailblazerRemembranceCaelus",
+  "mains": {
+   "3": [
+    "CriticalDamageBase",
+    "HealRatioBase"
+   ],
+   "4": [
+    "AttackAddedRatio",
+    "SpeedDelta"
+   ],
+   "5": [],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [],
+  "relic_sets": [],
+  "weights": {
+   "AttackAddedRatio": 0.0,
+   "AttackDelta": 0.0,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 0.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.25
+  }
+ },
+ "8009": {
+  "key": "TrailblazerElationCaelus",
+  "mains": {
+   "3": [
+    "CriticalChanceBase",
+    "CriticalDamageBase"
+   ],
+   "4": [
+    "SpeedDelta",
+    "AttackAddedRatio"
+   ],
+   "5": [
+    "ThunderAddedRatio",
+    "AttackAddedRatio"
+   ],
+   "6": [
+    "AttackAddedRatio",
+    "SPRatioBase"
+   ]
+  },
+  "ornament_sets": [
+   "325"
+  ],
+  "relic_sets": [
+   [
+    "129",
+    "129"
+   ],
+   [
+    "130",
+    "130"
+   ]
+  ],
+  "weights": {
+   "AttackAddedRatio": 0.25,
+   "AttackDelta": 0.25,
+   "BreakDamageAddedRatioBase": 0.0,
+   "CriticalChanceBase": 1.0,
+   "CriticalDamageBase": 1.0,
+   "DefenceAddedRatio": 0.0,
+   "DefenceDelta": 0.0,
+   "HPAddedRatio": 0.0,
+   "HPDelta": 0.0,
+   "SpeedDelta": 1.0,
+   "StatusProbabilityBase": 0.0,
+   "StatusResistanceBase": 0.0
+  }
+ }
+}
